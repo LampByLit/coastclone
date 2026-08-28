@@ -1,6 +1,6 @@
 # Coast Team Moving
 
-Website for Coast Team Moving, a Vancouver Island moving company. Includes a quote wizard (route, truck, labour) and a booking request form.
+Website for Coast Team Moving. Includes a quote wizard (route, truck, labour) and a booking request form, among other static pages.
 
 ## Run
 
